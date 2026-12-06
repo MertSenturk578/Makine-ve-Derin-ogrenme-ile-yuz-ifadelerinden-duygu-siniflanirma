@@ -1,4 +1,4 @@
-# FER-2013 ile Yüz İfadelerinden Duygu Sınıflandırma (DNN ve CNN karşılaştırılmıştır.)
+# FER-2013 ile Yüz İfadelerinden Duygu Sınıflandırma (DNN ve CNN karşılaştırması)
 
 Kullanılan veri seti kaynağı: https://www.kaggle.com/datasets/msambare/fer2013
 
