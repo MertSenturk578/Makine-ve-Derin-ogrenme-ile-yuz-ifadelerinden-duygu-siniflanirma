@@ -1,0 +1,1 @@
+# FER-2013-ile-Y-z-fadelerinden-Duygu-S-n-fland-rma-DNN-vs.-CNN-
